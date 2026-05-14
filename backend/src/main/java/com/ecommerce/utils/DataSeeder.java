@@ -144,6 +144,6 @@ public class DataSeeder implements CommandLineRunner {
                 productRepository.saveAll(products);
 
                 log.info("Database seeded successfully with {} products, {} categories, and 2 users",
-                                products.size(), 4);
+                                products.size(), 2);
         }
 }
